@@ -1,0 +1,295 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Libre+Bodoni:ital,wght@0,400..700;1,400..700&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+ul {
+  list-style-type: none;
+}
+
+ul,
+p {
+  margin: 0;
+  padding: 0;
+}
+
+a {
+  display: inline-block;
+  text-decoration: none;
+}
+
+.container {
+  max-width: 1710px;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+.title1 {
+  font-size: 48px;
+  font-family: "Libre Bodoni", serif;
+  color: white;
+  text-align: center;
+  text-transform: uppercase;
+  margin: 30px 0;
+  max-width: 600px;
+  font-weight: 200;
+  letter-spacing: 2px;
+}
+.title2 {
+  font-size: 48px;
+  font-family: "Libre Bodoni", serif;
+  color: #644135;
+  max-width: 500px;
+  font-weight: lighter;
+  text-transform: uppercase;
+  margin: 30px 0;
+}
+.sub-hd {
+  font-size: 20px;
+  font-family: "DM Sans", sans-serif;
+  color: black;
+  font-weight: 600;
+}
+.primary-btn {
+  background-color: white;
+  color: #644135;
+  padding: 10px 30px;
+  font-family: "DM Sans", sans-serif;
+  font-size: 16px;
+  text-transform: uppercase;
+  text-align: center;
+}
+
+.primary-btn:hover {
+  background-color: transparent;
+  color: white;
+  outline: 1px solid white;
+}
+.secondery-btn {
+  background-color: #644135;
+  color: white;
+  padding: 10px 30px;
+  font-family: "DM Sans", sans-serif;
+  font-size: 16px;
+  text-transform: uppercase;
+  text-align: center;
+}
+.secondery-btn:hover {
+  background-color: transparent;
+  color: #644135;
+  outline: 1px solid #644135;
+}
+
+/* Header Section------------- */
+.top-header {
+  background-color: #644135;
+  font-family: "DM Sans", sans-serif;
+  font-size: 18px;
+  padding: 5px 0;
+  text-transform: uppercase;
+}
+.nav-link {
+  text-transform: uppercase;
+  font-family: "DM Sans", sans-serif;
+  font-size: 20px;
+  color: black;
+  padding: 0 !important;
+  transition: color 0.3s ease;
+}
+
+.b1 {
+  border-right: 1px solid #644135;
+}
+.user,
+.cart {
+  padding: 0 20px;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: #644135 !important;
+}
+
+.offcanvas {
+  flex-direction: row;
+}
+
+.cart-icon {
+  margin: 0 6px 0 22px;
+}
+
+.cart-text > span {
+  font-weight: bold;
+}
+
+/* Banner Section----------------------- */
+.banner-section {
+  min-height: 100vh;
+  background: url("../asset/banner-bg.png") center / cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.banner-cntn {
+  margin-top: 100px;
+}
+
+.banner-sub {
+  font-size: 20px;
+  font-family: "DM Sans", sans-serif;
+  color: white;
+  text-align: center;
+  text-transform: uppercase;
+  font-weight: 600;
+  letter-spacing: 2px;
+}
+
+/* About Section */
+.about-section {
+  padding: 100px 0;
+}
+.abt-para {
+  font-family: "DM Sans", sans-serif;
+  font-size: 18px;
+  color: rgba(0, 0, 0, 0.662);
+  margin: 30px 0;
+}
+.img-cntn{
+    max-width: 650px;
+}
+.img-cntn1 {
+  max-width: 790px;
+}
+.abt-cntn-2 {
+  margin-left: 100px;
+}
+/* CATEGORIES SECTION */
+.categories-sec{
+    padding: 100px 0;
+}
+.categories-sec .title2{
+    max-width: none;
+    text-align: center;
+}
+.card-txt{
+    font-size: 20px;
+    font-family: "Libre Bodoni", serif;
+    color: black;
+}
+.card-1{
+    max-width: 200px;
+}
+.card-img{
+    background-color: #644135;
+    padding: 55px;
+    
+}
+
+@media screen and (max-width: 1400px) {
+  .navbar-toggler {
+    position: relative;
+    z-index: 9999;
+    border-color: black !important;
+  }
+  .navbar-toggler-icon {
+    background-image: url(../asset/Hamburger_icon.svg.png);
+  }
+
+  .nav-item:not(:last-child) {
+    margin-right: 0;
+  }
+
+  .nav-btn {
+    margin-top: 15px;
+    border: none !important;
+  }
+  .cart-icon {
+    margin: 16px 0 0 8px;
+  }
+  .cart-text {
+    display: none;
+  }
+  .user {
+    margin-right: 10px;
+  }
+
+  .nav-link {
+    display: inline-block !important;
+  }
+
+  .offcanvas {
+    background: white;
+    backdrop-filter: blur(20px);
+    flex-direction: column;
+    text-align: center;
+    padding-top: 90px;
+  }
+
+  .nav-item {
+    margin-top: 20px;
+    margin-left: 0 !important;
+  }
+  .nav-icon {
+    margin-top: 20px;
+    justify-content: center !important;
+  }
+
+  .offcanvas .navbar-nav {
+    justify-content: center;
+    align-items: center;
+  }
+}
+@media screen and (max-width: 992px) {
+  .abt-cntn-2 {
+    margin-left: 0;
+    margin-top: 30px;
+    text-align: center;
+  }
+  .title2 {
+    margin: 30px auto;
+  }
+  .img-cntn1, .img-cntn {
+    margin: 0 auto;
+  }
+  .abt-para {
+    max-width: 500px;
+    margin: 30px auto;
+    text-align: center  ;
+  }
+  .abt-btn{
+
+    display: flex;
+    justify-content: center;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .top-header {
+    font-size: 14px;
+  }
+  .banner-sub {
+    font-size: 16px;
+  }
+  .title1 {
+    font-size: 30px;
+  }
+  .title2 {
+    font-size: 30px;
+  }
+}
+@media screen and (max-width: 576px) {
+  
+  .title2 {
+    font-size: 25px;
+    margin: 20px auto;
+  }
+  .card-list{
+    justify-content: center !important;
+    
+  }
+  .card-1{
+    margin-left: 10px;
+  }
+  
+}
